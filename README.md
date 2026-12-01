@@ -1,56 +1,86 @@
-# Welcome to your Expo app 👋
+# 🚀 Space Escape Runner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A fun and interactive space-themed arcade game built using **React Native and Expo**. Control a spaceship, dodge incoming asteroids, survive as long as possible, and achieve your highest score!
 
-## Get started
+## 🎮 About the Project
 
-1. Install dependencies
+Space Escape Runner is a mobile arcade game where players navigate a spaceship through space while avoiding randomly generated asteroids. The game includes dynamic obstacles, collision detection, score tracking, and high-score storage.
 
-   ```bash
-   npm install
-   ```
+## ✨ Features
 
-2. Start the app
+- 🚀 Spaceship-based gameplay
+- ☄️ Dynamic asteroid generation
+- 💥 Collision detection
+- 🏆 Real-time score tracking
+- 🎯 Game-over functionality
+- 💾 High-score storage using AsyncStorage
+- 📱 Mobile-friendly gaming experience
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Technologies Used
 
-In the output, you'll find options to open the app in a
+- React Native
+- Expo
+- JavaScript
+- Expo Router
+- AsyncStorage
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📂 Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+SpaceEscapeRunner/
+├── app/
+├── assets/
+├── components/
+├── package.json
+├── app.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+*Note: Update this structure if your actual project folders are different.*
 
-### Other setup steps
+## ⚙️ Installation and Setup
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 1. Clone the repository
 
-## Learn more
+```bash
+git clone https://github.com/aishwaryaaishu4319-gif/SpaceEscapeRunner.git
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 2. Navigate to the project directory
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+cd SpaceEscapeRunner
+```
 
-## Join the community
+### 3. Install dependencies
 
-Join our community of developers creating universal apps.
+```bash
+npm install
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 4. Start the application
+
+```bash
+npx expo start
+```
+
+Follow the Expo instructions to run the application on a compatible device or emulator.
+
+## 🎯 How to Play
+
+1. Start the game.
+2. Control your spaceship to avoid incoming asteroids.
+3. Survive as long as possible.
+4. Earn points while playing.
+5. Try to beat your highest score!
+
+## 👩‍💻 Developer
+
+**Aishwarya N V**
+
+- GitHub: https://github.com/aishwaryaaishu4319-gif
+- Project: https://github.com/aishwaryaaishu4319-gif/SpaceEscapeRunner
+
+---
+
+⭐ If you like this project, consider giving it a star!
